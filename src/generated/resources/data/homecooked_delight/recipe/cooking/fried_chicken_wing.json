@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "tag": "c:oil"
+    },
+    {
+      "tag": "c:oil"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 4,
+    "id": "homecooked_delight:fried_chicken_wing"
+  }
+}

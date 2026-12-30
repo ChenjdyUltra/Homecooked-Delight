@@ -1,0 +1,112 @@
+package com.chenjdy.homecooked_delight.init;
+
+import com.chenjdy.homecooked_delight.HomecookedDelight;
+import com.chenjdy.homecooked_delight.item.MooncakeItem;
+import com.chenjdy.homecooked_delight.item.ToothKnifeItem;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import vectorwing.farmersdelight.common.FoodValues;
+import vectorwing.farmersdelight.common.item.ConsumableItem;
+
+import static vectorwing.farmersdelight.common.registry.ModItems.bowlFoodItem;
+import static vectorwing.farmersdelight.common.registry.ModItems.foodItem;
+
+public class ModItems {
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(HomecookedDelight.MODID);
+
+    // 五花肉
+    public static final DeferredItem<Item> PORK_BELLY = ITEMS.register("pork_belly",
+            () -> new Item(foodItem(FoodValues.BACON)));
+    // 熟五花肉
+    public static final DeferredItem<Item> COOK_PORK_BELLY = ITEMS.register("cook_pork_belly",
+            () -> new Item(foodItem(FoodValues.COOKED_BACON)));
+    // 鸡翅
+    public static final DeferredItem<Item> CHICKEN_WING = ITEMS.register("chicken_wing",
+            () -> new Item(foodItem(FoodValues.BACON)));
+    // 熟鸡翅
+    public static final DeferredItem<Item> COOK_CHICKEN_WING = ITEMS.register("cook_chicken_wing",
+            () -> new Item(foodItem(FoodValues.COOKED_BACON)));
+    // 卤蛋
+    public static final DeferredItem<Item> BRAISED_EGG = ITEMS.register("braised_egg",
+            () -> new Item(foodItem(FoodValues.FRIED_EGG)));
+    // 卤五花肉
+    public static final DeferredItem<Item> BRAISED_PORK_BELLY = ITEMS.register("braised_pork_belly",
+            () -> new Item(foodItem(FoodValues.HAM)));
+    // 卤鸡翅
+    public static final DeferredItem<Item> BRAISED_CHICKEN_WING = ITEMS.register("braised_chicken_wing",
+            () -> new Item(foodItem(FoodValues.HAM)));
+    // 卤鸡丁
+    public static final DeferredItem<Item> BRAISED_CHICKEN_CUTS = ITEMS.register("braised_chicken_cuts",
+            () -> new Item(foodItem(FoodValues.HAM)));
+    // 卤海带
+    public static final DeferredItem<Item> BRAISED_KELP = ITEMS.register("braised_kelp",
+            () -> new Item(foodItem(FoodValues.BACON)));
+    // 鸡蛋灌饼
+    public static final DeferredItem<Item> EGG_FILLED_PANCAKE = ITEMS.register("egg_filled_pancake",
+            () -> new Item(foodItem(FoodValues.EGG_SANDWICH)));
+    // 鸡蛋炒馒头
+    public static final DeferredItem<Item> EGG_FRIED_MANTOU = ITEMS.register("egg_fried_mantou",
+            () -> new Item(foodItem(FoodValues.EGG_SANDWICH)));
+    // 煎饼果子
+    public static final DeferredItem<Item> JIANBING_GUOZI = ITEMS.register("jianbing_guozi",
+            () -> new Item(foodItem(FoodValues.MUTTON_WRAP)));
+    // 肉夹馍
+    public static final DeferredItem<Item> ROUGAMO = ITEMS.register("rougamo",
+            () -> new Item(foodItem(FoodValues.MUTTON_WRAP)));
+    // 豪华肉夹馍
+    public static final DeferredItem<Item> HAOHUA_ROUGAMO = ITEMS.register("haohua_rougamo",
+            () -> new Item(foodItem(ModFoods.HAOHUA_ROUGAMO)));
+    // 月饼
+    public static final DeferredItem<Item> MOONCAKE = ITEMS.register("mooncake",
+            () -> new MooncakeItem(foodItem(ModFoods.MOONCAKE)));
+    // 烧饼
+    public static final DeferredItem<Item> SHAOBING = ITEMS.register("shaobing",
+            () -> new Item(foodItem(FoodValues.KELP_ROLL_SLICE)));
+    // 馒头
+    public static final DeferredItem<Item> STEAMED_BUN = ITEMS.register("steamed_bun",
+            () -> new Item(foodItem(FoodValues.KELP_ROLL_SLICE)));
+    // 油酥面团
+    public static final DeferredItem<Item> SHORTCRUST_PASTRY = ITEMS.register("shortcrust_pastry",
+            () -> new Item(foodItem(FoodValues.WHEAT_DOUGH)));
+    // 油渣
+    public static final DeferredItem<Item> CRACKLINGS = ITEMS.register("cracklings",
+            () -> new Item(foodItem(FoodValues.COOKED_CHICKEN_CUTS)));
+    // 薄脆
+    public static final DeferredItem<Item> FRIED_CRISP_WRAPPER = ITEMS.register("fried_crisp_wrapper",
+            () -> new Item(foodItem(FoodValues.COOKED_CHICKEN_CUTS)));
+    // 炸鸡翅
+    public static final DeferredItem<Item> FRIED_CHICKEN_WING = ITEMS.register("fried_chicken_wing",
+            () -> new Item(foodItem(FoodValues.COOKED_BACON)));
+    // 炸蘑菇
+    public static final DeferredItem<Item> FRIED_MUSHROOM = ITEMS.register("fried_mushroom",
+            () -> new Item(foodItem(FoodValues.COOKED_CHICKEN_CUTS)));
+    // 碗装卤汁
+    public static final DeferredItem<Item> BOWL_BRAISING_SAUCE = ITEMS.register("bowl_braising_sauce",
+            () -> new ConsumableItem(bowlFoodItem(FoodValues.TOMATO_SAUCE)));
+    // 碗装土豆炖鸡块
+    public static final DeferredItem<Item> BOWL_OF_POTATO_CHICKEN = ITEMS.register("bowl_of_potato_chicken",
+            () -> new ConsumableItem(bowlFoodItem(FoodValues.BEEF_STEW)));
+    // 碗装大锅菜
+    public static final DeferredItem<Item> BOWL_DAGUOCAI = ITEMS.register("bowl_daguocai",
+            () -> new ConsumableItem(bowlFoodItem(FoodValues.BEEF_STEW)));
+    // 疙瘩汤
+    public static final DeferredItem<Item> DOUGH_DROP_SOUP = ITEMS.register("dough_drop_soup",
+            () -> new ConsumableItem(bowlFoodItem(FoodValues.BEEF_STEW)));
+    // 猪油
+    public static final DeferredItem<Item> LARD = ITEMS.register("lard",
+            () -> new Item(new Item.Properties().craftRemainder(Items.BOWL)));
+    // 葵花子油
+    public static final DeferredItem<Item> SUNFLOWER_OIL = ITEMS.register("sunflower_oil",
+            () -> new Item(new Item.Properties().craftRemainder(Items.GLASS_BOTTLE)));
+    // 香料包
+    public static final DeferredItem<Item> SPICE_POUCH = ITEMS.register("spice_pouch",
+            () -> new Item(new Item.Properties()));
+    // 牙齿
+    public static final DeferredItem<Item> TOOTH = ITEMS.register("tooth",
+            () -> new Item(new Item.Properties()));
+    // 牙齿刀
+    public static final DeferredItem<Item> TEETH_BLADE = ITEMS.register("teeth_blade",
+            () -> new ToothKnifeItem(new Item.Properties()));
+}

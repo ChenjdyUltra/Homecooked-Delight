@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chicken_wing": {
+      "conditions": {
+        "items": [
+          {
+            "items": "homecooked_delight:chicken_wing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "homecooked_delight:campfire/cook_chicken_wing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chicken_wing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "homecooked_delight:campfire/cook_chicken_wing"
+    ]
+  }
+}

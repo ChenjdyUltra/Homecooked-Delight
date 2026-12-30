@@ -1,0 +1,34 @@
+{
+  "parent": "homecooked_delight:main/rougamo",
+  "criteria": {
+    "has_main_haohua_rougamo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "homecooked_delight:haohua_rougamo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.homecooked_delight.main.haohua_rougamo.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "homecooked_delight:haohua_rougamo"
+    },
+    "title": {
+      "translate": "advancements.homecooked_delight.main.haohua_rougamo.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_haohua_rougamo"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

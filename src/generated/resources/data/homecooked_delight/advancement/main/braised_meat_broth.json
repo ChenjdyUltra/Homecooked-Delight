@@ -1,0 +1,33 @@
+{
+  "parent": "homecooked_delight:main/pork_belly",
+  "criteria": {
+    "has_main_braised_meat_broth": {
+      "conditions": {
+        "items": [
+          {
+            "items": "homecooked_delight:braised_meat_broth"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.homecooked_delight.main.braised_meat_broth.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "homecooked_delight:braised_meat_broth"
+    },
+    "title": {
+      "translate": "advancements.homecooked_delight.main.braised_meat_broth.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_braised_meat_broth"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "homecooked_delight:main/root",
+  "criteria": {
+    "has_main_pork_belly": {
+      "conditions": {
+        "items": [
+          {
+            "items": "homecooked_delight:pork_belly"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.homecooked_delight.main.pork_belly.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "homecooked_delight:pork_belly"
+    },
+    "title": {
+      "translate": "advancements.homecooked_delight.main.pork_belly.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_pork_belly"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

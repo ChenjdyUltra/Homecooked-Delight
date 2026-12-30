@@ -1,0 +1,34 @@
+{
+  "parent": "homecooked_delight:main/tooth",
+  "criteria": {
+    "has_main_teeth_blade": {
+      "conditions": {
+        "items": [
+          {
+            "items": "homecooked_delight:teeth_blade"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.homecooked_delight.main.teeth_blade.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "homecooked_delight:teeth_blade"
+    },
+    "title": {
+      "translate": "advancements.homecooked_delight.main.teeth_blade.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_teeth_blade"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

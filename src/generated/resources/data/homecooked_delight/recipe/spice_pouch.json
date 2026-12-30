@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "farmersdelight:canvas"
+    },
+    "D": {
+      "item": "minecraft:dandelion"
+    },
+    "P": {
+      "item": "minecraft:poppy"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "CD",
+    "PS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "homecooked_delight:spice_pouch"
+  }
+}

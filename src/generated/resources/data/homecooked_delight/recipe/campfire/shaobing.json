@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "homecooked_delight:shortcrust_pastry"
+  },
+  "result": {
+    "count": 1,
+    "id": "homecooked_delight:shaobing"
+  }
+}

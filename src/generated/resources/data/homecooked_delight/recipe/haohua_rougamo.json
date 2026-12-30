@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "homecooked_delight:shaobing"
+    },
+    {
+      "item": "homecooked_delight:braised_egg"
+    },
+    {
+      "item": "homecooked_delight:braised_pork_belly"
+    },
+    {
+      "item": "homecooked_delight:braised_chicken_cuts"
+    },
+    {
+      "item": "homecooked_delight:braised_kelp"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "homecooked_delight:haohua_rougamo"
+  }
+}

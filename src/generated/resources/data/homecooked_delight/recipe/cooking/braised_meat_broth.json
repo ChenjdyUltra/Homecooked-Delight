@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bucket"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "homecooked_delight:pork_belly"
+    },
+    {
+      "item": "homecooked_delight:spice_pouch"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "homecooked_delight:braised_meat_broth"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "homecooked_delight:main/root",
+  "criteria": {
+    "has_main_daguocai": {
+      "conditions": {
+        "items": [
+          {
+            "items": "homecooked_delight:daguocai"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.homecooked_delight.main.daguocai.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "homecooked_delight:daguocai"
+    },
+    "title": {
+      "translate": "advancements.homecooked_delight.main.daguocai.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_daguocai"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

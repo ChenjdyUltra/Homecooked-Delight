@@ -1,0 +1,33 @@
+{
+  "parent": "homecooked_delight:main/root",
+  "criteria": {
+    "has_main_tooth": {
+      "conditions": {
+        "items": [
+          {
+            "items": "homecooked_delight:tooth"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.homecooked_delight.main.tooth.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "homecooked_delight:tooth"
+    },
+    "title": {
+      "translate": "advancements.homecooked_delight.main.tooth.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_tooth"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

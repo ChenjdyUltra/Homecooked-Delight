@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "homecooked_delight:shaobing"
+    },
+    {
+      "item": "homecooked_delight:braised_pork_belly"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "homecooked_delight:rougamo"
+  }
+}
