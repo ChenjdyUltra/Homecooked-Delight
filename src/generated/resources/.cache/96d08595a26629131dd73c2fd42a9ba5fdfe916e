@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-30T11:59:33.2274266	Global Loot Modifiers : homecooked_delight
-06e81e32ef8e3efcf07de62c7399d377698f2d2c data/homecooked_delight/loot_modifiers/chicken_wing_from_chicken.json
-177ba50b4e5c659195f1e7d1958a0169972898f6 data/homecooked_delight/loot_modifiers/pork_belly_from_pig.json
+// 1.21.1	2026-12-30T20:10:24.6285772	Global Loot Modifiers : homecooked_delight
+5cc6bc550ed8fa91b5a0d0caa0a430f07ad2f4cb data/homecooked_delight/loot_modifiers/chicken_wing_from_chicken.json
+1064bd15b3f8427e960a2e3a05b8c3e94b76e9c0 data/homecooked_delight/loot_modifiers/pork_belly_from_pig.json
 dc6f0cefa597570da7dc80d991aebe2a6ed31985 data/neoforge/loot_modifiers/global_loot_modifiers.json
