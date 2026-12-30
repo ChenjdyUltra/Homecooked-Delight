@@ -38,6 +38,8 @@
   "block.homecooked_delight.petato_chicken": "土豆炖鸡块",
   "block.homecooked_delight.daguocai": "大锅菜",
 
+  "effect.homecooked_delight.luwei": "卤味",
+
   "death.attack.homecooked_delight.tooth_broken": "%1$s的牙口似乎不太好",
   "death.attack.homecooked_delight.tooth_broken.player": "%1$s的牙口似乎不太好",
 

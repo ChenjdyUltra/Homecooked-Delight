@@ -29,13 +29,13 @@ public class GlobalLootModifiers extends GlobalLootModifierProvider {
     @Override
     protected void start() {
         this.add("pork_belly_from_pig", new AddLootTableModifier(new LootItemCondition[]{
-                killedWithKnife(),
+                //killedWithKnife(),
                 entityIs(EntityType.PIG),
                 LootItemRandomChanceCondition.randomChance(0.5F).build()
         }, bonusTable("pork_belly_from_pig")));
 
         this.add("chicken_wing_from_chicken", new AddLootTableModifier(new LootItemCondition[]{
-                killedWithKnife(),
+                //killedWithKnife(),
                 entityIs(EntityType.CHICKEN),
                 LootItemRandomChanceCondition.randomChance(0.5F).build()
         }, bonusTable("chicken_wing_from_chicken")));

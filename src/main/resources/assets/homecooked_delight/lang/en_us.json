@@ -38,6 +38,8 @@
   "block.homecooked_delight.petato_chicken": "Potato Chicken",
   "block.homecooked_delight.daguocai": "Daguocai",
 
+  "effect.homecooked_delight.luwei": "Luwei",
+
   "death.attack.homecooked_delight.tooth_broken": "%1$s seems to have poor teeth",
   "death.attack.homecooked_delight.tooth_broken.player": "%1$s seems to have poor teeth",
 
