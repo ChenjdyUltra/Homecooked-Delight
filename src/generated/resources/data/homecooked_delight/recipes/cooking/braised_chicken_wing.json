@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "item": "homecooked_delight:chicken_wing"
+    },
+    {
+      "item": "homecooked_delight:bowl_braising_sauce"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 4,
+    "item": "homecooked_delight:braised_chicken_wing"
+  }
+}

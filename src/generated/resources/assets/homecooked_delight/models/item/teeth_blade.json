@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "homecooked_delight:item/teeth_blade"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_steamed_bun": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "homecooked_delight:steamed_bun"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "minecraft:textures/block/stone.png",
+    "description": {
+      "translate": "advancements.homecooked_delight.main.root.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "homecooked_delight:steamed_bun"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.homecooked_delight.main.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_steamed_bun"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

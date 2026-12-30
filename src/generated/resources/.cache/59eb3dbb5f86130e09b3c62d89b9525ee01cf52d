@@ -1,0 +1,6 @@
+// 1.20.1	2026-12-30T17:21:34.9401254	Loot Tables
+daa781193675748085c551c0d722f6a155a41591 data/homecooked_delight/loot_tables/blocks/braised_meat_broth.json
+0867fcb6ffd7255d6bc6453d0faee9ecb554bc5e data/homecooked_delight/loot_tables/blocks/daguocai.json
+141a7ed11ebd136f83eb7c933d620deb87189012 data/homecooked_delight/loot_tables/blocks/petato_chicken.json
+0f074e714747fd59662926f7cc9083a3859f230c data/homecooked_delight/loot_tables/loot_modifiers/chicken_wing_from_chicken.json
+ab91d3b3ee1adef465e1ced33481933d7d6756d9 data/homecooked_delight/loot_tables/loot_modifiers/pork_belly_from_pig.json

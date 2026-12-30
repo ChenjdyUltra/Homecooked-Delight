@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "forge:dough"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:oil"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "homecooked_delight:egg_filled_pancake"
+  }
+}

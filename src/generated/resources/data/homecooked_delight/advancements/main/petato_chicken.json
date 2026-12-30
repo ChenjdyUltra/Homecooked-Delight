@@ -1,0 +1,38 @@
+{
+  "parent": "homecooked_delight:main/root",
+  "criteria": {
+    "has_main_petato_chicken": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "homecooked_delight:petato_chicken"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.homecooked_delight.main.petato_chicken.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "homecooked_delight:petato_chicken"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.homecooked_delight.main.petato_chicken.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_petato_chicken"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

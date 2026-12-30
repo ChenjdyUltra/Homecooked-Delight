@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pork_belly": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "homecooked_delight:pork_belly"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "homecooked_delight:smelting/cook_pork_belly"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_pork_belly",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "homecooked_delight:smelting/cook_pork_belly"
+    ]
+  },
+  "sends_telemetry_event": false
+}

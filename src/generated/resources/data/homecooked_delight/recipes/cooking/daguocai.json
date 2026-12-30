@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:cauldron"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "forge:vegetables"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "tag": "forge:oil"
+    },
+    {
+      "tag": "forge:crops/tomato"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "homecooked_delight:pork_belly"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "homecooked_delight:daguocai"
+  }
+}

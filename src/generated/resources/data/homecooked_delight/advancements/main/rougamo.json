@@ -1,0 +1,38 @@
+{
+  "parent": "homecooked_delight:main/braised_meat_broth",
+  "criteria": {
+    "has_main_rougamo": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "homecooked_delight:rougamo"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.homecooked_delight.main.rougamo.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "homecooked_delight:rougamo"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.homecooked_delight.main.rougamo.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_main_rougamo"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
